@@ -982,7 +982,7 @@ window.FrushSite = (() => {
       year: '2026',
       format: '제품 광고',
       source: '밤새굿잠',
-      youtubeUrl: 'https://youtu.be/CaA0mLTXb5w',
+      youtubeUrl: 'https://youtu.be/wNt4yCtRqv8',
       team: ['frush'],
       publishedAt: '2026-08-13',
       theme: 'dark'
@@ -1034,7 +1034,7 @@ window.FrushSite = (() => {
       year: '2026',
       format: '행사 영상',
       source: '경남 자연보호경진대회',
-      youtubeUrl: 'https://youtu.be/l3ZhgjlxBS8',
+      youtubeUrl: 'https://youtu.be/FQYIClNlwiU',
       team: ['frush'],
       publishedAt: '2026-10-19',
       theme: 'light'
@@ -1047,7 +1047,7 @@ window.FrushSite = (() => {
       year: '2026',
       format: '브랜드 광고',
       source: '보정미르휴먼센터 · 코오롱스포렉스',
-      youtubeUrl: 'https://youtu.be/LhsTNMeosuY',
+      youtubeUrl: 'https://youtu.be/V6SjgTgygWw',
       team: ['frush'],
       publishedAt: '2026-10-25',
       theme: 'dark'
