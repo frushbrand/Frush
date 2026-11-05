@@ -982,9 +982,9 @@ window.FrushSite = (() => {
       year: '2026',
       format: '제품 광고',
       source: '밤새굿잠',
-      youtubeUrl: 'https://youtu.be/VyeKHKInDkU',
+      youtubeUrl: 'https://youtu.be/CaA0mLTXb5w',
       team: ['frush'],
-      publishedAt: '2026-08-30',
+      publishedAt: '2026-08-13',
       theme: 'dark'
     },
     {
@@ -1025,6 +1025,32 @@ window.FrushSite = (() => {
       team: ['frush'],
       publishedAt: '2026-09-30',
       theme: 'light'
+    },
+    {
+      id: 'yt-gyeongnam-nature',
+      category: 'others',
+      categoryLabel: '기타 영상',
+      title: '더 푸른 경남, 함께 만드는 내일',
+      year: '2026',
+      format: '행사 영상',
+      source: '경남 자연보호경진대회',
+      youtubeUrl: 'https://youtu.be/l3ZhgjlxBS8',
+      team: ['frush'],
+      publishedAt: '2026-10-19',
+      theme: 'light'
+    },
+    {
+      id: 'yt-bojeong-mir-human-center',
+      category: 'ads',
+      categoryLabel: '광고',
+      title: '오늘, 뭐 하고 놀까?',
+      year: '2026',
+      format: '브랜드 광고',
+      source: '보정미르휴먼센터 · 코오롱스포렉스',
+      youtubeUrl: 'https://youtu.be/LhsTNMeosuY',
+      team: ['frush'],
+      publishedAt: '2026-10-25',
+      theme: 'dark'
     }
   ];
 
@@ -1863,3 +1889,4 @@ window.FrushSite = (() => {
     assetPath
   };
 })();
+
