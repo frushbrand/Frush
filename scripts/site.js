@@ -988,6 +988,22 @@ window.FrushSite = (() => {
       team: ['frush'],
       publishedAt: '2026-10-25',
       theme: 'dark'
+    },
+    {
+      id: 'yt-ticketlink-live-arena',
+      category: 'others',
+      categoryLabel: '기타 영상',
+      title: '안전한 관람을 위한 약속',
+      year: '2026',
+      format: '비상 대피 안내 영상',
+      source: '올림픽공원 · 한국체육산업개발(주)',
+      description: 'KSPO DOME, 올림픽홀, 티켓링크 라이브아레나의 대피 동선을 한국어·중국어·영어·일본어로 안내하는 영상 총 12편을 제작했습니다.',
+      sample: '티켓링크 라이브아레나 한국어판',
+      poster: 'Images/Portfolio/261110-olympic-park.webp',
+      youtubeUrl: 'https://youtu.be/k33JuEmetEQ',
+      team: ['frush'],
+      publishedAt: '2026-11-10',
+      theme: 'light'
     }
   ];
 
@@ -1293,6 +1309,8 @@ window.FrushSite = (() => {
             <div class="mt-4 space-y-2 text-sm ${subColor}">
               <p><span class="font-semibold ${textColor}">종류</span> ${work.format}</p>
               ${options.showSource && work.source ? `<p><span class="font-semibold ${textColor}">소재</span> ${work.source}</p>` : ''}
+              ${options.showSource && work.description ? `<p class="leading-relaxed">${work.description}</p>` : ''}
+              ${options.showSource && work.sample ? `<p><span class="font-semibold ${textColor}">대표 영상</span> ${work.sample}</p>` : ''}
             </div>
           </div>
         </button>
