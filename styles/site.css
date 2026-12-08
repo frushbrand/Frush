@@ -18,6 +18,16 @@ body {
   word-break: keep-all;
 }
 
+/* Natural Korean line breaks: headings split into balanced lines, body
+   copy avoids leaving a single word stranded on the last line. */
+h1, h2, h3, .subhero-headline {
+  text-wrap: balance;
+}
+
+p, li, .more-card__desc, .team-intro__desc {
+  text-wrap: pretty;
+}
+
 ::-webkit-scrollbar { width: 0.6rem; }
 ::-webkit-scrollbar-track { background: #e5e7eb; }
 ::-webkit-scrollbar-thumb { background: var(--brand-main); border-radius: 9999px; }
