@@ -993,7 +993,9 @@ window.FrushSite = (() => {
       id: 'yt-ticketlink-live-arena',
       category: 'others',
       categoryLabel: '기타 영상',
-      title: '안전한 관람을 위한 약속',
+      title: '올림픽공원 비상 대피 안내',
+      anchor: 'olympic-park',
+      venues: ['올림픽홀', 'KSPO DOME', '티켓링크 라이브아레나'],
       year: '2026',
       format: '비상 대피 안내 영상',
       source: '올림픽공원 · 한국체육산업개발(주)',
@@ -1282,7 +1284,7 @@ window.FrushSite = (() => {
     const poster = getWorkPoster(work);
     const playback = getWorkPlayback(work);
     return `
-      <article class="work-card reveal overflow-hidden rounded-[2rem] ${cardBg} shadow-sm" data-reveal>
+      <article${work.anchor ? ` id="${work.anchor}" style="scroll-margin-top: 7rem"` : ''} class="work-card reveal overflow-hidden rounded-[2rem] ${cardBg} shadow-sm" data-reveal>
         <button
           type="button"
           class="block w-full text-left"
@@ -1308,6 +1310,7 @@ window.FrushSite = (() => {
             <p class="text-lg font-semibold ${textColor}">${work.title}</p>
             <div class="mt-4 space-y-2 text-sm ${subColor}">
               <p><span class="font-semibold ${textColor}">종류</span> ${work.format}</p>
+              ${darkSurface && work.venues ? `<p class="leading-relaxed" style="text-wrap:balance">${work.venues.map(venue => `<span class="inline-block">${venue}</span>`).join(' · ')}</p>` : ''}
               ${options.showSource && work.source ? `<p><span class="font-semibold ${textColor}">소재</span> ${work.source}</p>` : ''}
               ${options.showSource && work.description ? `<p class="leading-relaxed">${work.description}</p>` : ''}
               ${options.showSource && work.sample ? `<p><span class="font-semibold ${textColor}">대표 영상</span> ${work.sample}</p>` : ''}
@@ -1393,7 +1396,12 @@ window.FrushSite = (() => {
           <article class="strength-card strength-card--team flex flex-col rounded-[2.25rem] p-7 shadow-soft reveal sm:p-9" data-reveal>
             <p class="text-sm font-semibold uppercase tracking-[0.28em] text-brand-main">Why Frush</p>
             <h2 class="mt-4 text-3xl font-semibold leading-[1.18] text-white sm:text-[2.4rem]">전략과 실행,<br>그리고 신뢰를<br>한 팀으로 연결합니다</h2>
-            <p class="mt-5 max-w-xl text-sm leading-7 text-white/70 sm:text-base">서울대 출신 대표, PD 출신 기획자, 전문성 있는 영상 작업자 팀이 함께<br class="hidden sm:block"> 브랜드 목적을 정리하고 결과물까지 밀도 있게 완성합니다.</p>
+            <p class="mt-5 max-w-xl text-sm leading-7 text-white/70 sm:text-base" style="text-wrap:balance">
+              <span class="block">서울대 출신 대표와 PD 출신 기획자,</span>
+              <span class="block">영상 전문가가 한 팀을 이룹니다.</span>
+              <span class="block">브랜드의 목표를 함께 정리하고</span>
+              <span class="block">기획부터 편집까지 책임집니다.</span>
+            </p>
             <div class="team-photo-frame mt-8 overflow-hidden rounded-[1.75rem]">
               <img src="${assetPath(TEAM_PHOTO_URL)}" alt="프러쉬 스튜디오 팀 단체 사진" class="h-full w-full object-cover">
             </div>
