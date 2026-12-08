@@ -77,6 +77,7 @@ window.FrushSite = (() => {
   ];
 
   const awards = [
+    { year: '2026.11', title: '유튜브 실버 버튼 수상', org: 'YouTube' },
     { year: '2025.12', title: '농림축산식품부 장관상 수상', org: '농림축산식품부' },
     { year: '2025.12', title: '대한민국 인도적 지원 AI 홍보 공모전 장려상', org: '한국국제협력단' },
     { year: '2025.12', title: '대전 AI영상 콘텐츠 공모전 자유형식 부문 우수상', org: '대전정보문화산업진흥원' },
@@ -1002,7 +1003,7 @@ window.FrushSite = (() => {
     }
   ];
 
-  const featuredWorkIds = ['yt-lifetime-trailer', 'yt-shinramyun', 'yt-deopocket', 'yt-today-korea', 'yt-oneulman-1', 'yt-occuloc', 'yt-ecotum-30', 'yt-hoochamjal'];
+  const featuredWorkIds = ['yt-nh-loan', 'yt-shinramyun', 'yt-bojeong-mir-human-center', 'yt-today-korea', 'yt-oneulman-1', 'yt-occuloc', 'yt-ecotum-30', 'yt-ticketlink-live-arena'];
 
   const assetPath = (path) => encodeURI(path);
   const YOUTUBE_EMBED_BASE = 'https://www.youtube.com/embed/';
@@ -1342,7 +1343,7 @@ window.FrushSite = (() => {
     if (!target) return;
 
     const stats = [
-      { value: '50+', label: '누적 제작 실적' },
+      { value: '80+', label: '누적 제작 실적' },
       { value: '5.0', label: '프로젝트 만족도' },
       { value: 'ALL', label: '세로형·광고·필름 전 포맷' }
     ];
@@ -1385,8 +1386,8 @@ window.FrushSite = (() => {
         <section class="grid items-stretch gap-6 lg:grid-cols-[0.92fr_1.08fr]">
           <article class="strength-card strength-card--team flex flex-col rounded-[2.25rem] p-7 shadow-soft reveal sm:p-9" data-reveal>
             <p class="text-sm font-semibold uppercase tracking-[0.28em] text-brand-main">Why Frush</p>
-            <h2 class="mt-4 text-3xl font-semibold leading-[1.18] text-white sm:text-[2.4rem]">전략과 실행, 그리고 신뢰를<br class="hidden sm:block"> 한 팀으로 연결합니다</h2>
-            <p class="mt-5 max-w-xl text-sm leading-7 text-white/70 sm:text-base">서울대 출신 대표, PD 출신 기획자, 전문성 있는 영상 작업자 팀이 함께 브랜드 목적을 정리하고 결과물까지 밀도 있게 완성합니다.</p>
+            <h2 class="mt-4 text-3xl font-semibold leading-[1.18] text-white sm:text-[2.4rem]">전략과 실행,<br>그리고 신뢰를<br>한 팀으로 연결합니다</h2>
+            <p class="mt-5 max-w-xl text-sm leading-7 text-white/70 sm:text-base">서울대 출신 대표, PD 출신 기획자, 전문성 있는 영상 작업자 팀이 함께<br class="hidden sm:block"> 브랜드 목적을 정리하고 결과물까지 밀도 있게 완성합니다.</p>
             <div class="team-photo-frame mt-8 overflow-hidden rounded-[1.75rem]">
               <img src="${assetPath(TEAM_PHOTO_URL)}" alt="프러쉬 스튜디오 팀 단체 사진" class="h-full w-full object-cover">
             </div>
