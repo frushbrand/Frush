@@ -36,6 +36,7 @@ window.FrushSite = (() => {
     'Images/Partner/260914 리버티.png',
     'Images/Partner/260915 다이빙 히어로.png',
     'Images/Partner/260930 에데나 봉안당.png',
+    'Images/Partner/261110 한국체육산업개발(주).png',
     'Images/Partner/COCX.png',
     'Images/Partner/FLEUR JARDIN.png',
     'Images/Partner/K-FOTITO.png',
@@ -986,19 +987,6 @@ window.FrushSite = (() => {
       team: ['frush'],
       publishedAt: '2026-10-25',
       theme: 'dark'
-    },
-    {
-      id: 'yt-ticketlink-live-arena',
-      category: 'others',
-      categoryLabel: '기타 영상',
-      title: '안전한 관람을 위한 약속',
-      year: '2026',
-      format: '비상 대피 안내 영상',
-      source: '티켓링크 라이브아레나 · 한국체육산업개발(주)',
-      youtubeUrl: 'https://youtu.be/k33JuEmetEQ',
-      team: ['frush'],
-      publishedAt: '2026-11-10',
-      theme: 'light'
     }
   ];
 
