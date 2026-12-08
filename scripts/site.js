@@ -993,15 +993,11 @@ window.FrushSite = (() => {
       id: 'yt-ticketlink-live-arena',
       category: 'others',
       categoryLabel: '기타 영상',
-      title: '올림픽공원 비상 대피 안내',
+      title: '안전한 관람을 위한 약속',
       anchor: 'olympic-park',
-      venues: ['올림픽홀', 'KSPO DOME', '티켓링크 라이브아레나'],
       year: '2026',
       format: '비상 대피 안내 영상',
-      source: '올림픽공원 · 한국체육산업개발(주)',
-      description: 'KSPO DOME, 올림픽홀, 티켓링크 라이브아레나의 대피 동선을 한국어·중국어·영어·일본어로 안내하는 영상 총 12편을 제작했습니다.',
-      sample: '티켓링크 라이브아레나 한국어판',
-      poster: 'Images/Portfolio/261110-olympic-park.webp',
+      source: '올림픽공원',
       youtubeUrl: 'https://youtu.be/k33JuEmetEQ',
       team: ['frush'],
       publishedAt: '2026-11-10',
@@ -1310,10 +1306,7 @@ window.FrushSite = (() => {
             <p class="text-lg font-semibold ${textColor}">${work.title}</p>
             <div class="mt-4 space-y-2 text-sm ${subColor}">
               <p><span class="font-semibold ${textColor}">종류</span> ${work.format}</p>
-              ${darkSurface && work.venues ? `<p class="leading-relaxed" style="text-wrap:balance">${work.venues.map(venue => `<span class="inline-block">${venue}</span>`).join(' · ')}</p>` : ''}
               ${options.showSource && work.source ? `<p><span class="font-semibold ${textColor}">소재</span> ${work.source}</p>` : ''}
-              ${options.showSource && work.description ? `<p class="leading-relaxed">${work.description}</p>` : ''}
-              ${options.showSource && work.sample ? `<p><span class="font-semibold ${textColor}">대표 영상</span> ${work.sample}</p>` : ''}
             </div>
           </div>
         </button>
@@ -1362,15 +1355,13 @@ window.FrushSite = (() => {
         name: '프러쉬 팀',
         en: 'FRUSH TEAM',
         logo: 'Images/ms-icon-150x150_v1.png',
-        desc: '서울대 출신 영상·광고 전문가로 구성되어, 브랜드 목적과 메시지를 설계합니다.',
-        members: ['서보훈', '오현수', '김정민']
+        desc: '서울대 출신 영상·광고 전문가로 구성되어, 브랜드 목적과 메시지를 설계합니다.'
       },
       {
         name: 'BMH 팀',
         en: 'BMH TEAM',
         logo: 'Images/BMH 로고.jpg',
-        desc: 'PD 출신 기획·영상 전문가로 구성되어, 현장감 있는 연출과 완성도를 담당합니다.',
-        members: ['윤세민', '이찬영']
+        desc: 'PD 출신 기획·영상 전문가로 구성되어, 현장감 있는 연출과 완성도를 담당합니다.'
       }
     ];
 
@@ -1384,9 +1375,6 @@ window.FrushSite = (() => {
           </div>
         </div>
         <p class="team-intro__desc">${team.desc}</p>
-        <div class="team-intro__members">
-          ${team.members.map((name) => `<span class="member-chip">${name}</span>`).join('')}
-        </div>
       </div>
     `;
 

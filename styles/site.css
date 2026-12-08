@@ -586,36 +586,6 @@ p, li, .more-card__desc, .team-intro__desc {
   color: #64748b;
 }
 
-.team-intro__members {
-  margin-top: 0.95rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-}
-
-.member-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.32rem;
-  padding: 0.32rem 0.72rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(6, 78, 59, 0.14);
-  background: var(--brand-light);
-  color: var(--brand-dark);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
-.member-chip--lead {
-  background: var(--brand-main);
-  border-color: var(--brand-main);
-  color: #ffffff;
-}
-
-.member-chip--lead i {
-  font-size: 0.62rem;
-}
-
 .awards-band {
   width: 100%;
 }
